@@ -1,0 +1,5 @@
+{
+  "name": "React Linux System Monitor",
+  "description": "A web-based UI simulating a Linux remote system management tool. It provides a terminal-like interface to monitor and manage simulated system processes, with an AI-powered analysis feature using the Gemini API.",
+  "requestFramePermissions": []
+}
